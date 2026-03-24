@@ -3,6 +3,7 @@
 
 # next.js
 /.next
+/.open-next
 /out
 
 # production
@@ -20,6 +21,8 @@ pnpm-debug.log*
 
 # env
 .env*
+.dev.vars
 
 # typescript
 *.tsbuildinfo
+/.wrangler
